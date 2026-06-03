@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kushagra Chaubey — Data Scientist</title>
+
+<meta name="description" content="Computer Science Engineering student with a passion for transforming raw data into meaningful insights and building intelligent systems.">
+
+<meta property="og:title" content="Kushagra Chaubey — Data Scientist">
+<meta property="og:description" content="Computer Science Engineering student passionate about Data Science, Machine Learning, NLP, and AI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kush14codes.github.io/kushagra-portfolio/">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kushagra Chaubey — Data Scientist">
+<meta name="twitter:description" content="Computer Science Engineering student passionate about Data Science, Machine Learning, NLP, and AI.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #1a1a18;
+    --ink-2: #4a4a46;
+    --ink-3: #8a8a84;
+    --paper: #f7f5f0;
+    --paper-2: #eeecea;
+    --paper-3: #e4e1db;
+    --accent: #2d5a3d;
+    --accent-light: #e8f0eb;
+    --accent-mid: #4a8c60;
+    --rule: 1px solid #d8d5ce;
+    --serif: 'DM Serif Display', Georgia, serif;
+    --sans: 'DM Sans', system-ui, sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(247,245,240,0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: var(--rule);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 56px;
+  }
+  .nav-name { font-family: var(--serif); font-size: 1.05rem; letter-spacing: 0.01em; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.82rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--ink-2); text-decoration: none; transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--accent); }
+
+  /* HERO */
+  .hero {
+    padding: 140px 0 80px;
+    max-width: 900px; margin: 0 auto; padding-left: 2rem; padding-right: 2rem;
+  }
+  .hero-label {
+    font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--accent-mid); margin-bottom: 1.25rem;
+    display: flex; align-items: center; gap: 0.6rem;
+  }
+  .hero-label::before {
+    content: ''; display: inline-block;
+    width: 28px; height: 1px; background: var(--accent-mid);
+  }
+  h1 {
+    font-family: var(--serif); font-size: clamp(2.8rem, 6vw, 4.5rem);
+    line-height: 1.08; letter-spacing: -0.01em;
+    color: var(--ink); margin-bottom: 1.5rem;
+  }
+  h1 em { font-style: italic; color: var(--accent); }
+  .hero-bio {
+    font-size: 1.05rem; color: var(--ink-2); max-width: 560px;
+    line-height: 1.75; margin-bottom: 2.5rem;
+  }
+  .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-family: var(--sans); font-size: 0.82rem; font-weight: 500;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    text-decoration: none; padding: 0.7rem 1.5rem;
+    border-radius: 2px; transition: all 0.2s; cursor: pointer;
+  }
+  .btn-primary {
+    background: var(--ink); color: var(--paper);
+    border: 1px solid var(--ink);
+  }
+  .btn-primary:hover { background: var(--accent); border-color: var(--accent); }
+  .btn-outline {
+    background: transparent; color: var(--ink);
+    border: 1px solid var(--paper-3);
+  }
+  .btn-outline:hover { border-color: var(--ink); }
+
+  /* SECTIONS */
+  section { max-width: 900px; margin: 0 auto; padding: 80px 2rem; border-top: var(--rule); }
+  .section-header {
+    display: flex; align-items: baseline; gap: 1.5rem; margin-bottom: 3rem;
+  }
+  .section-num {
+    font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--ink-3);
+  }
+  h2 { font-family: var(--serif); font-size: 2rem; font-weight: 400; color: var(--ink); }
+
+  /* SKILLS */
+  .skill-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
+  .skill-group {
+    background: var(--paper-2); border: var(--rule);
+    padding: 1.25rem 1.5rem; border-radius: 2px;
+  }
+  .skill-group-title {
+    font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--accent-mid); margin-bottom: 0.75rem;
+  }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .tag {
+    font-size: 0.78rem; font-weight: 400;
+    background: var(--paper); border: var(--rule);
+    color: var(--ink-2); padding: 0.2rem 0.6rem; border-radius: 2px;
+  }
+
+  /* PROJECTS */
+  .projects-grid { display: grid; gap: 2px; }
+  .project-card {
+    background: var(--paper-2); border: var(--rule);
+    padding: 2rem; border-radius: 2px;
+    transition: background 0.2s;
+    position: relative; overflow: hidden;
+  }
+  .project-card::before {
+    content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+    width: 3px; background: var(--accent); opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .project-card:hover { background: var(--accent-light); }
+  .project-card:hover::before { opacity: 1; }
+  .project-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem; gap: 1rem; }
+  .project-title { font-family: var(--serif); font-size: 1.3rem; font-weight: 400; }
+  .project-link {
+    font-size: 0.72rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--accent-mid); text-decoration: none; white-space: nowrap;
+    border: 1px solid var(--accent-mid); padding: 0.3rem 0.8rem; border-radius: 2px;
+    transition: all 0.2s; flex-shrink: 0;
+  }
+  .project-link:hover { background: var(--accent); color: white; border-color: var(--accent); }
+  .project-desc { color: var(--ink-2); font-size: 0.92rem; margin-bottom: 1.25rem; line-height: 1.7; }
+  .project-bullets { list-style: none; margin-bottom: 1.25rem; }
+  .project-bullets li {
+    font-size: 0.88rem; color: var(--ink-2); padding: 0.3rem 0 0.3rem 1.25rem;
+    position: relative; border-top: 1px solid var(--paper-3);
+  }
+  .project-bullets li::before {
+    content: '→'; position: absolute; left: 0; color: var(--accent-mid);
+    font-size: 0.8rem;
+  }
+  .project-tech { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .tech-tag {
+    font-size: 0.72rem; font-weight: 500; letter-spacing: 0.04em;
+    background: var(--accent-light); color: var(--accent);
+    padding: 0.15rem 0.55rem; border-radius: 2px;
+    border: 1px solid #b8d4c0;
+  }
+
+  /* EDUCATION */
+  .edu-card {
+    background: var(--paper-2); border: var(--rule);
+    padding: 2rem; border-radius: 2px; margin-bottom: 2px;
+  }
+  .edu-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem; }
+  .edu-degree { font-family: var(--serif); font-size: 1.25rem; font-weight: 400; }
+  .edu-year { font-size: 0.78rem; color: var(--ink-3); font-weight: 500; letter-spacing: 0.05em; }
+  .edu-institution { color: var(--ink-2); font-size: 0.92rem; margin-bottom: 0.4rem; }
+  .edu-gpa {
+    display: inline-block; font-size: 0.78rem; font-weight: 500;
+    background: var(--accent-light); color: var(--accent);
+    padding: 0.2rem 0.6rem; border-radius: 2px;
+    border: 1px solid #b8d4c0;
+  }
+
+  /* CERTIFICATIONS */
+  .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+  .cert-card {
+    background: var(--paper-2); border: var(--rule);
+    padding: 1rem 1.25rem; border-radius: 2px;
+    display: flex; flex-direction: column; gap: 0.25rem;
+  }
+  .cert-title { font-size: 0.88rem; font-weight: 500; color: var(--ink); line-height: 1.4; }
+  .cert-issuer { font-size: 0.75rem; color: var(--ink-3); letter-spacing: 0.04em; }
+
+  /* CONTACT */
+  .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; }
+  .contact-item {
+    display: flex; flex-direction: column; gap: 0.25rem;
+    padding: 1.25rem; background: var(--paper-2); border: var(--rule); border-radius: 2px;
+    text-decoration: none; transition: background 0.2s;
+  }
+  .contact-item:hover { background: var(--accent-light); }
+  .contact-label { font-size: 0.7rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-3); }
+  .contact-value { font-size: 0.92rem; color: var(--ink); font-weight: 400; word-break: break-all; }
+
+  /* FOOTER */
+  footer {
+    text-align: center; padding: 2rem;
+    font-size: 0.78rem; color: var(--ink-3);
+    border-top: var(--rule); max-width: 900px; margin: 0 auto;
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .hero-label { animation: fadeUp 0.5s ease both; }
+  h1 { animation: fadeUp 0.5s 0.1s ease both; }
+  .hero-bio { animation: fadeUp 0.5s 0.2s ease both; }
+  .hero-actions { animation: fadeUp 0.5s 0.3s ease both; }
+
+  @media (max-width: 640px) {
+    nav { padding: 0 1rem; }
+    .nav-links { gap: 1.2rem; }
+    section { padding: 60px 1.25rem; }
+    .hero { padding: 120px 1.25rem 60px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-name">Kushagra Chaubey</span>
+  <ul class="nav-links">
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <p class="hero-label">Aspiring Data Scientist</p>
+  <h1>Kushagra<br><em>Chaubey</em></h1>
+  <p class="hero-bio">
+    Computer Science Engineering student with a passion for transforming raw data into meaningful insights and building intelligent systems. Currently seeking internships to apply ML, NLP, and data engineering skills in real-world environments.
+  </p>
+  <div class="hero-actions">
+    <a href="https://www.linkedin.com/in/kushagra-chaubey-a86049291/" target="_blank" class="btn btn-primary">LinkedIn Profile ↗</a>
+    <a href="https://github.com/kush14codes" target="_blank" class="btn btn-outline">GitHub ↗</a>
+    <a href="mailto:kushagrachaubey11@gmail.com" class="btn btn-outline">Get in Touch</a>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-header">
+    <span class="section-num">01</span>
+    <h2>Skills</h2>
+  </div>
+  <div class="skill-groups">
+    <div class="skill-group">
+      <p class="skill-group-title">Languages</p>
+      <div class="skill-tags">
+        <span class="tag">Python</span>
+        <span class="tag">SQL</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <p class="skill-group-title">Data Analysis</p>
+      <div class="skill-tags">
+        <span class="tag">Pandas</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">Matplotlib</span>
+        <span class="tag">Seaborn</span>
+        <span class="tag">EDA</span>
+        <span class="tag">Data Wrangling</span>
+        <span class="tag">Data Cleaning</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <p class="skill-group-title">Machine Learning</p>
+      <div class="skill-tags">
+        <span class="tag">Scikit-Learn</span>
+        <span class="tag">Classification</span>
+        <span class="tag">Regression</span>
+        <span class="tag">Model Evaluation</span>
+        <span class="tag">Feature Engineering</span>
+        <span class="tag">TF-IDF</span>
+        <span class="tag">Cosine Similarity</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <p class="skill-group-title">NLP</p>
+      <div class="skill-tags">
+        <span class="tag">Text Preprocessing</span>
+        <span class="tag">Tokenisation</span>
+        <span class="tag">Stemming</span>
+        <span class="tag">Stopword Removal</span>
+        <span class="tag">WordCloud</span>
+        <span class="tag">NLP Pipelines</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <p class="skill-group-title">Tools & Databases</p>
+      <div class="skill-tags">
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">Jupyter</span>
+        <span class="tag">VS Code</span>
+        <span class="tag">Git</span>
+        <span class="tag">Streamlit</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-header">
+    <span class="section-num">02</span>
+    <h2>Projects</h2>
+  </div>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-header">
+        <h3 class="project-title">Email / SMS Spam Classifier</h3>
+        <div style="display: flex; flex-direction: column; gap: 0.4rem; flex-shrink: 0;">
+          <a href="https://github.com/kush14codes/sms-spam-classifier" target="_blank" class="project-link">View on GitHub ↗</a>
+          <a href="https://sms-spam-classifier-uyr6uzttnyc87pmeptpqv8.streamlit.app/" target="_blank" class="project-link">Live Application ↗</a>
+        </div>
+      </div>
+      <p class="project-desc">A spam detection system for SMS and email messages, with real-time prediction via an interactive Streamlit web app.</p>
+      <ul class="project-bullets">
+        <li>Built classification system using Naive Bayes, Logistic Regression, and Random Forest; selected best model by accuracy and precision.</li>
+        <li>Designed full text preprocessing pipeline: tokenisation, stopword removal, stemming, and TF-IDF / CountVectorizer feature extraction.</li>
+        <li>Conducted EDA with WordClouds and frequency analysis; deployed real-time prediction interface via Streamlit.</li>
+      </ul>
+      <div class="project-tech">
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">Scikit-Learn</span>
+        <span class="tech-tag">NLP</span>
+        <span class="tech-tag">Streamlit</span>
+        <span class="tech-tag">TF-IDF</span>
+        <span class="tech-tag">Naive Bayes</span>
+        <span class="tech-tag">Logistic Regression</span>
+        <span class="tech-tag">Random Forest</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <h3 class="project-title">Content-Based Movie Recommendation System</h3>
+        <a href="https://github.com/kush14codes/Movie-recommender-System" target="_blank" class="project-link">View on GitHub ↗</a>
+      </div>
+      <p class="project-desc">A recommendation engine built on the TMDB 5000 dataset delivering top-5 personalised movie suggestions using Cosine Similarity on Bag-of-Words vectors.</p>
+      <ul class="project-bullets">
+        <li>Developed recommendation engine delivering top-5 suggestions using Cosine Similarity on 5,000-feature Bag-of-Words vectors.</li>
+        <li>Engineered unified feature representations combining overviews, genres, keywords, cast, and director with NLP preprocessing.</li>
+        <li>Serialised processed datasets and similarity matrices for efficient deployment and retrieval.</li>
+      </ul>
+      <div class="project-tech">
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">Pandas</span>
+        <span class="tech-tag">Scikit-Learn</span>
+        <span class="tech-tag">NLP</span>
+        <span class="tech-tag">CountVectorizer</span>
+        <span class="tech-tag">Cosine Similarity</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-header">
+    <span class="section-num">03</span>
+    <h2>Education</h2>
+  </div>
+
+  <div class="edu-card">
+    <div class="edu-header">
+      <h3 class="edu-degree">B.Tech in Computer Science Engineering</h3>
+      <span class="edu-year">2023 – 2027</span>
+    </div>
+    <p class="edu-institution">Pimpri Chinchwad University, Pune</p>
+    <span class="edu-gpa">CGPA 8.52 / 10</span>
+  </div>
+
+  <div style="margin-top: 3rem;">
+    <div class="section-header" style="margin-bottom: 1.5rem;">
+      <span class="section-num" style="font-size: 0.8rem; color: var(--ink-3);">Certifications</span>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <span class="cert-title">Machine Learning for Data Science</span>
+        <span class="cert-issuer">Codebasics</span>
+      </div>
+      <div class="cert-card">
+        <span class="cert-title">Mathematics & Statistics for Data Science</span>
+        <span class="cert-issuer">Codebasics</span>
+      </div>
+      <div class="cert-card">
+        <span class="cert-title">Python for Data Science</span>
+        <span class="cert-issuer">Codebasics</span>
+      </div>
+      <div class="cert-card">
+        <span class="cert-title">SQL for Data Science</span>
+        <span class="cert-issuer">Codebasics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header">
+    <span class="section-num">04</span>
+    <h2>Get in Touch</h2>
+  </div>
+  <p style="color: var(--ink-2); margin-bottom: 2rem; max-width: 460px; font-size: 0.95rem;">
+    Open to internship opportunities and collaborations in data science and machine learning. Feel free to reach out.
+  </p>
+  <div class="contact-grid">
+    <a href="mailto:kushagrachaubey11@gmail.com" class="contact-item">
+      <span class="contact-label">Email</span>
+      <span class="contact-value">kushagrachaubey11@gmail.com</span>
+    </a>
+    <a href="https://www.linkedin.com/in/kushagra-chaubey-a86049291/" target="_blank" class="contact-item">
+      <span class="contact-label">LinkedIn</span>
+      <span class="contact-value">linkedin.com/in/kushagra-chaubey</span>
+    </a>
+    <a href="https://github.com/kush14codes" target="_blank" class="contact-item">
+      <span class="contact-label">GitHub</span>
+      <span class="contact-value">github.com/kushagrachaubey</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>Kushagra Chaubey · Aspiring Data Scientist · Pune, India</p>
+</footer>
+
+</body>
+</html>
